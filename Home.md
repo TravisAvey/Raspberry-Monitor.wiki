@@ -5,6 +5,8 @@ This is a repository on the basics of getting your Raspberry Pi set up with Moti
 ***
 
 ## Set up Raspberry Pi
+
+### IP Address
 You'll need to power on your Pi and connect to the internet.  I run my Pi headless, where I SSH into it and run commands from a terminal.  First you'll need your Pi's ip address:
 
 `pi$ ifconfig`
@@ -15,6 +17,7 @@ This will spit out a bunch of info, you are looking for a line that looks like:
 
 Write down the inet address; this is your internal LAN ip address.
 
+### Enable SSH
 You'll also need to enable SSH; it will most likely be disabled by default.
 
 `$ sudo raspi-config`
@@ -27,6 +30,7 @@ Then you can SSH into your Pi from Windows (I use [Git Bash](https://git-scm.com
 
 Note: This is the IP address you got from `ifconfig`.  It will prompt for the password, the default is probably `raspberry` if you are running Raspbian.  Otherwise, you'll need to check the instructions from where you downloaded the Raspberry image from.
 
+### Update the Pi
 Now you should update your Pi with:
 
 `$ sudo apt rpi-update`
